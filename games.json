@@ -1,0 +1,61 @@
+{
+ "who": "w1",
+ "games": [
+  {
+   "id": "03-mini-golf",
+   "number": 3,
+   "title": "Міні-гольф хаосу",
+   "tagline": "Гольф на тортах, у саду й у каньйоні. Став другові пастки",
+   "url": "https://myziura.github.io/igry-w1/03-mini-golf/",
+   "cover": "https://myziura.github.io/igry-w1/03-mini-golf/cover.jpg",
+   "trailer": "https://myziura.github.io/igry-w1/03-mini-golf/trailer.mp4",
+   "trailerPoster": "https://myziura.github.io/igry-w1/03-mini-golf/trailer.jpg",
+   "players": "2",
+   "minutes": 20,
+   "platform": "pc",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "10-balloon",
+   "number": 10,
+   "title": "Повітряна куля",
+   "tagline": "Один кошик на двох, п'ять краєвидів і вітер замість керма",
+   "url": "https://myziura.github.io/igry-w1/10-balloon/",
+   "cover": "https://myziura.github.io/igry-w1/10-balloon/cover.jpg",
+   "trailer": null,
+   "trailerPoster": null,
+   "players": "2",
+   "minutes": 18,
+   "platform": "pc",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "12-castles",
+   "number": 12,
+   "title": "Замки й катапульти",
+   "tagline": "Збудуй замок, сховай короля і рознеси замок друга",
+   "url": "https://myziura.github.io/igry-w1/12-castles/",
+   "cover": "https://myziura.github.io/igry-w1/12-castles/cover.jpg",
+   "trailer": null,
+   "trailerPoster": null,
+   "players": "2",
+   "minutes": 0,
+   "platform": "pc",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "15-sumo",
+   "number": 15,
+   "title": "Сумо на крижині",
+   "tagline": "Двоє товстунів, одна крижина. Зіпхни друга у воду!",
+   "url": "https://myziura.github.io/igry-w1/15-sumo/",
+   "cover": "https://myziura.github.io/igry-w1/15-sumo/cover.jpg",
+   "trailer": null,
+   "trailerPoster": null,
+   "players": "2",
+   "minutes": 8,
+   "platform": "pc",
+   "updated": "2026-12-24"
+  }
+ ]
+}
